@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collection of Fresh Cakes,Brownies,Breads&More</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Overlock:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Inter", sans-serif;
+
+        }
+
+        .overlock-regular {
+            font-family: "Overlock", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        .overlock-bold {
+            font-family: "Overlock", sans-serif;
+            font-weight: 700;
+            font-style: normal;
+        }
+
+        .overlock-black {
+            font-family: "Overlock", sans-serif;
+            font-weight: 900;
+            font-style: normal;
+        }
+
+        .overlock-regular-italic {
+            font-family: "Overlock", sans-serif;
+            font-weight: 400;
+            font-style: italic;
+        }
+
+        .overlock-bold-italic {
+            font-family: "Overlock", sans-serif;
+            font-weight: 700;
+            font-style: italic;
+        }
+
+        .overlock-black-italic {
+            font-family: "Overlock", sans-serif;
+            font-weight: 900;
+            font-style: italic;
+        }
+
+
+        .heading {
+            text-align: center;
+            color: #a9802A;
+            font-size: 13px;
+            font-weight: 500;
+            font-family: "Inter", sans-serif;
+        }
+
+        .logo {
+            width: 20%;
+            border: none;
+
+        }
+
+        .logo img {
+            display: block;
+            width: 230px;
+
+        }
+
+        .flexbox {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 2px solid#a9802A;
+            border-bottom: 2px solid#a9802A;
+
+
+        }
+
+        .searchbutton {
+            display: flex;
+            justify-content: flex-start;
+            width: 20%;
+            align-items: baseline;
+            gap: 20px;
+            padding-left: 15px;
+            padding-right: 15px;
+
+        }
+
+        .navlist {
+            display: flex;
+            justify-content: flex-end;
+            width: 60%;
+            list-style: none;
+            gap: 30px;
+            color: #bea064;
+            margin-right: 13px;
+            font-weight: 600;
+            font-size: 13.5px;
+
+        }
+
+        .navlist a {
+            text-decoration: none;
+            color: #bea064;
+
+        }
+
+        .searchbar {
+            position: relative;
+            width: 32%;
+
+        }
+
+        .searchbar input {
+            padding: 3px 6px;
+            font-size: 13px;
+            border-radius: 20px;
+            border: 1px solid #a9802A;
+            width: 90%;
+            height: 25px;
+            font-weight: 500;
+        }
+
+        .searchbar input::placeholder {
+            color: #a9802A;
+        }
+
+        .searchbar i {
+            position: absolute;
+            top: 7px;
+            right: 3px;
+            font-size: 20px;
+            color: #a9802A;
+
+        }
+
+        .searchright {
+            width: 41%;
+
+        }
+
+        .order-button {
+            padding: 3px 6px;
+            border: 1px solid #a9802A;
+            border-radius: 20px;
+            background-color: #f4bcb4;
+            cursor: pointer;
+            width: 100%;
+            height: 30px;
+            color: #a9802A;
+            font-size: 13px;
+        }
+
+        .knowbtns {
+
+            padding: 3px 6px;
+            border: 1px solid #a9802A;
+            border-radius: 20px;
+            cursor: pointer;
+            background-color: #f4bcb4;
+            height: 25px;
+            color: #a9802A;
+            font-size: 13px;
+        }
+
+        .knowbtn {
+            padding: 3px 6px;
+            border: 1px solid #a9802A;
+            border-radius: 20px;
+            cursor: pointer;
+            background-color: rgb(178, 221, 211);
+            height: 40px;
+            color: #a9802A;
+            font-size: 13px;
+            width: 140px;
+
+        }
+
+
+        .broma {
+            padding-top: 60px;
+            font-size: 18px;
+            color: #a9802a;
+            font-weight: 700;
+            font-family: "Overlock", sans-serif;
+            text-align: center;
+            padding-bottom: 5px;
+        }
+
+        .mine {
+            padding: 0px 100px;
+            text-align: center;
+            font-size: 18px;
+            font-family: "Inter", sans-serif;
+            padding-bottom: 180px;
+        }
+
+        .sim {
+            background-image: url("back.webp");
+
+        }
+
+        .first {
+            display: flex;
+
+            gap: 25px;
+            padding: 40px;
+        }
+
+        .one {
+            width: 25%;
+            text-align: center;
+        }
+
+        .one img {
+            width: 100%;
+        }
+
+        .query {
+            background-image: url("backg.webp");
+            text-align: center;
+            padding: 50px;
+            height: 400px;
+        
+        }
+
+        .mines {
+            padding-bottom: 30px;
+        }
+        .site-footer {
+    background-color: #fdf3ec;
+    border-top: 2px solid #a9802A;
+   
+    padding: 40px 20px 20px;
+    color: #a9802A;
+    font-family: "Inter", sans-serif;
+    font-size: 13px;
+    text-align: center;
+}
+
+.footer-container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.footer-logo img {
+    width: 150px;
+    margin-bottom: 20px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #a9802A;
+    font-weight: 600;
+}
+
+.footer-social {
+    margin-bottom: 20px;
+}
+
+.footer-social a {
+    margin: 0 10px;
+    font-size: 16px;
+    color: #a9802A;
+    text-decoration: none;
+}
+
+.footer-social a:hover {
+    color: #bea064;
+}
+
+.footer-bottom p {
+    font-size: 12px;
+    color: #a9802A;
+}
+
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="heading">
+            <p>Upto Rs. 200 OFF on the First Order. T&C apply.</p>
+        </div>
+    </header>
+    <div class="flexbox">
+        <div class="logo">
+            <a href="index.html"><img src="thelogo.avif" alt="logo"></a> </div>
+        <ul class="navlist">
+            <li><a href="aboutus.html">ABOUT US</a></li>
+            <li><a href="products.html">PRODUCTS</a></li>
+            <li><a href="specialitycakes.html">SPECIALITY CAKES</a></li>
+             <li><a href="findus.html">FIND US</a></li>
+             <li><a href="contact.html">CONTACT US</a></li>
+        </ul>
+        <div class="searchbutton">
+            <div class="searchbar">
+                <input type="text" placeholder="SEARCH">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <div class="searchright">
+                <button class="order-button">ORDER ONLINE</button>
+            </div>
+        </div>
+    </div>
+    <div class="sim">
+        <div class="broma">
+            <h1>THEBROMA PRODUCTS</h1>
+        </div>
+        <div class="mine">
+            <p>At Theobroma, we offer a wide range of products, both sweet & savoury. Our offerings include
+                indulgent<br> brownies, cakes & desserts, artisanal breads, puffs & quiches, wholesome sandwiches, wraps
+                & rolls, beverages<br> and more.</p>
+        </div>
+    </div>
+    <div class="first">
+        <div class="one">
+            <img src="brownies.webp">
+            <p>Brownies</p>
+            <div class="orderonline">
+                <button class="knowbtns">ORDER ONLINE</button></div>
+        </div>
+        <div class="one">
+            <img src="whole.jpg">
+            <p> Breads</p>
+            <div class="orderonline">
+                <button class="knowbtns">ORDER ONLINE</button></div>
+        </div>
+        <div class="one">
+            <img src="croi.webp">
+
+            <p>Croissants</p>
+            <div class="orderonline">
+                <button class="knowbtns">ORDER ONLINE</button></div>
+        </div>
+        <div class="one">
+            <img src="pastries.webp">
+
+            <p>Pastries</p>
+            <div class="orderonline">
+                <button class="knowbtns">ORDER ONLINE</button></div>
+        </div>
+    </div>
+
+
+
+    </div>
+    <div class="first">
+        <div class="one">
+            <img src="bev.jpg">
+            <p>Beverages</p>
+            <div class="orderonline">
+                <button class="knowbtns">ORDER ONLINE</button></div>
+        </div>
+        <div class="one">
+            <img src="san.webp">
+            <p> Sandwich and Savouries</p>
+            <div class="orderonline">
+                <button class="knowbtns">ORDER ONLINE</button></div>
+        </div>
+        <div class="one">
+            <img src="bis.jpg">
+
+            <p>Biscuits, Cookies & Crackers</p>
+            <div class="orderonline">
+                <button class="knowbtns">ORDER ONLINE</button></div>
+        </div>
+        <div class="one">
+            <img src="cak.webp">
+
+            <p>Cakes</p>
+            <div class="orderonline">
+                <button class="knowbtns">ORDER ONLINE</button></div>
+        </div>
+
+
+    </div>
+    <div class="first">
+        <div class="one">
+            <img src="comb.jpg">
+            <p>Combos</p>
+            <div class="orderonline">
+                <button class="knowbtns">ORDER ONLINE</button></div>
+        </div>
+        <div class="one">
+            <img src="des.webp">
+            <p> Deserts & Cupcakes</p>
+            <div class="orderonline">
+                <button class="knowbtns">ORDER ONLINE</button></div>
+        </div>
+        <div class="one">
+            <img src="te.webp">
+
+            <p>TeaCakes</p>
+            <div class="orderonline">
+                <button class="knowbtns">ORDER ONLINE</button></div>
+        </div>
+        <div class="one">
+            <img src="gif.webp">
+
+            <p>Gifting</p>
+            <div class="orderonline">
+                <button class="knowbtns">ORDER ONLINE</button></div>
+        </div>
+
+
+    </div>
+    <div class="query">
+        <div class="queries">
+            <h1>For Queries & Orders</h1>
+        </div>
+        <div class="mines">
+            <p>Please contact us with your queries or to discuss your requirements.</p>
+        </div>
+        <div class="orderonline">
+            <button class="knowbtn">CONTACT US</button></div>
+    </div>
+    </div>
+        <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="thelogo.avif" alt="Theobroma Logo">
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="aboutus.html">About Us</a>
+                <a href="products.html">Products</a>
+                <a href="specialitycakes.html">Speciality Cakes</a>
+                <a href="findus.html">Find Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Theobroma. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+
+</html>
